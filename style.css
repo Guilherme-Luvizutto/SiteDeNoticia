@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    background-color: antiquewhite;
+    padding: 20px;
+}
+
+.topo {
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: blue;
+}
+
+main {
+    padding: 20px;
+    margin: auto;
+    max-width: 900px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    margin: 5px 0;
+}
+
+h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    margin-bottom: 6px;
+    font-size: 20px;
+    color: #555;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+figcaption {
+    font-size: 14px;
+    text-align: center;
+    color: gray;
+}
+
+#trocarParaEscuro {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#trocarParaEscuro:hover {
+    background-color: #333;
+}
+
+.modo-escuro {
+    background-color: #121212;
+    color: white;
+}
+
+.modo-escuro header {
+    background-color: #1e1e1e;
+}
+
+.modo-escuro nav a {
+    color: white;
+}
+
+.modo-escuro nav a:hover {
+    color: #4da6ff
+}
+
+article {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    margin: 20px;
+}
+
+.modo-escuro article {
+    background-color: #1e1e1e;
+}
+
+#fontes {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #ddd;
+}
+
+#fontes li {
+    margin-bottom: 10px;
+}
+
+#fontes a {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+#fontes a:hover {
+    text-decoration: underline;
+    color: #004999;
+
+}
+
+#fontes h3 {
+    margin-bottom: 15px;
+}
+
+.modo-escuro #fontes {
+    border-top: 2px solid #444;
+}
+
+.modo-escuro #fontes a {
+    color: #66b3ff;
+}
+
+@media (max-width: 768px){
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    .topo {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
